@@ -1,8 +1,10 @@
 FROM node:24.22.1-alpine3.24 AS base
 
 # Upgrade OS packages with known CVEs in the base image (openssl CVE-2026-14456,
-# zlib CVE-2026-85091). zlib is preinstalled, so `apk add` would not update it.
-RUN apk upgrade --no-cache libcrypto3 libssl3 zlib
+# zlib CVE-2026-85091, busybox/busybox-binsh/ssl_client CVE-2026-140044,
+# CVE-2026-38754, CVE-2026-124747). These are preinstalled, so `apk add` would
+# not update them.
+RUN apk upgrade --no-cache libcrypto3 libssl3 zlib busybox busybox-binsh ssl_client
 
 FROM base AS deps
 WORKDIR /app
