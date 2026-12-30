@@ -1,6 +1,6 @@
 'use client';
 
-import React, { ComponentType, CSSProperties, FC, ReactNode } from 'react';
+import { ComponentType, CSSProperties, FC, ReactNode } from 'react';
 import classNames from 'classnames';
 import { FixedSizeList as OriginalList } from 'react-window';
 const List = OriginalList as unknown as ComponentType<any>;

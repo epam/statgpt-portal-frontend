@@ -1,5 +1,4 @@
 import type { Decorator, Meta, StoryObj } from '@storybook/react-vite';
-import React from 'react';
 import {
   IconCheck,
   IconInfoCircle,

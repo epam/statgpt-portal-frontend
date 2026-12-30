@@ -1,6 +1,6 @@
 'use client';
 
-import React, { createContext, ReactNode, useContext, useMemo } from 'react';
+import { createContext, ReactNode, useContext, useMemo } from 'react';
 import { DeploymentConfiguration } from '../types/deployment-configuration';
 import { FormSchemaButtonOption } from '@epam/ai-dial-shared';
 

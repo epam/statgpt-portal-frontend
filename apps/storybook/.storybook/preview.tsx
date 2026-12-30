@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import type { ComponentType, FC } from 'react';
 import type { Decorator, Preview } from '@storybook/react-vite';
 import {

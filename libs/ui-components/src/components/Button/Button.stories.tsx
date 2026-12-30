@@ -1,5 +1,4 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import React from 'react';
 import { IconArrowRight, IconStar } from '@tabler/icons-react';
 import { Button } from './Button';
 
