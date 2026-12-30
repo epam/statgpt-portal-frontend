@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import React, { useId, useState } from 'react';
+import { useId, useState } from 'react';
 
 import { Input } from './Input';
 

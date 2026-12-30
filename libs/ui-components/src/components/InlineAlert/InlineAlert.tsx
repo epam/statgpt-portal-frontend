@@ -1,6 +1,6 @@
 'use client';
 
-import React, { ReactNode } from 'react';
+import { ReactNode } from 'react';
 import { useInlineAlertConfig } from './InlineAlertContext';
 import { InlineAlertType } from './types';
 import { mergeClasses } from '../../utils/mergeClasses';

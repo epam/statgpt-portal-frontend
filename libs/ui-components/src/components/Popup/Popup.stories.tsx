@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Popup } from './Popup';
 import { PopUpSize, PopUpState } from '../../types/pop-up';
 

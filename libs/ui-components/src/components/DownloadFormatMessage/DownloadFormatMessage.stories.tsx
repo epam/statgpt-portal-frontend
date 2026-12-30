@@ -1,6 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconExternalLink } from '@tabler/icons-react';
-import React from 'react';
 import { DownloadFormatMessage } from './DownloadFormatMessage';
 
 const meta: Meta<typeof DownloadFormatMessage> = {

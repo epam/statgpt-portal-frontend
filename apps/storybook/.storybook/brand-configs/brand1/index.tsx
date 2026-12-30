@@ -1,4 +1,3 @@
-import React from 'react';
 import { InlineAlertConfig } from '@epam/statgpt-ui-components';
 import ErrorIcon from '../assets/error.svg';
 import WarningIcon from '../assets/warning.svg';
