@@ -1,5 +1,13 @@
 # Filters & Dataset Merging — Spec Index
 
+## OpenSpec migration status
+
+`openspec/specs/filter-state-persistence/spec.md` is authoritative for the verified
+filter-state system-message write behavior. This document retains the detailed flow and the
+read/restore path; those parts remain under the legacy spec convention until separately
+migrated. Other documents in this folder remain authoritative for their behavior unless this
+ledger explicitly says otherwise.
+
 > **Scope is broader than "filters."** This folder documents the full lifecycle
 > of how users select data dimensions, how those selections are reconciled across
 > multiple datasets, how the available values are constrained by the SDMX API,

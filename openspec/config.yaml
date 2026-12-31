@@ -1,0 +1,63 @@
+schema: spec-driven
+
+context: |
+  # StatGPT Portal Frontend
+
+  ## Repository scope
+  This Nx workspace contains reusable StatGPT frontend libraries and the portals-example
+  application. OpenSpec main specs describe verified behavior implemented in this repository.
+  Unimplemented goals belong in change proposals, not in main specs as if already delivered.
+
+  Mandatory documentation-scope rule for every agent run: inspect this repository's source,
+  tests, configuration, and explicitly stated goals before writing or updating documentation.
+  Document only behavior implemented here and goals assigned to this repository. Do not infer,
+  cite, or describe downstream consumers, client deployments, other repositories, or external
+  use cases. Describe dependencies only at boundaries implemented by this repository; make no
+  claims about dependency internals or usage elsewhere. If required facts are outside this scope,
+  mark them unknown and ask for direction instead of assuming.
+
+  ## Stack
+  - Nx 22.7 monorepo with reusable TypeScript/React libraries and a Next.js App Router example app.
+  - React 19, Next.js 16, TypeScript 5.9, Tailwind CSS 3.4.
+  - Tests use the repository's Nx targets with Jest/Vitest depending on the project.
+  - Repository-wide commands are documented in CLAUDE.md and package.json.
+
+  ## Layout
+  - apps/portals-example: example portal application.
+  - libs/*: reusable frontend packages.
+  - openspec/specs/*: verified current behavior for capabilities migrated to OpenSpec.
+  - specs/system/*: existing subsystem references; behavior remains governed by these until
+    the migration ledger identifies the corresponding OpenSpec capability.
+
+rules:
+  specs:
+    - >-
+      Main specs describe verified current behavior in this repository. Put unimplemented goals
+      in a change proposal and distinguish them from delivered behavior.
+    - >-
+      Follow the repository documentation-scope rule: do not infer, cite, or describe behavior
+      from downstream consumers, client deployments, other repositories, or external use cases.
+      Describe dependencies only at the boundary implemented here.
+    - >-
+      Use testable SHALL/MUST requirements and WHEN/THEN scenarios. Prefer behavior and invariants
+      over file-by-file summaries or implementation prescriptions.
+    - >-
+      Keep paths repository-relative and use them only as navigation aids. Do not use line-number
+      references as durable evidence.
+    - >-
+      Check the migration ledger in specs/system/filters/README.md. OpenSpec is authoritative only
+      for behavior explicitly marked as migrated; legacy references remain authoritative for
+      unmigrated behavior.
+  proposal:
+    - >-
+      State the repository-scoped problem, desired outcome, non-goals, acceptance criteria,
+      affected capabilities, and relevant source/test paths. Separate verified facts from
+      assumptions and identify unknowns.
+  design:
+    - >-
+      Record implementation decisions and trade-offs only when they are needed for the change;
+      do not duplicate the long-lived behavioral requirements from the main specs.
+  tasks:
+    - >-
+      Break work into small verifiable steps. Include spec updates and relevant test/validation
+      commands in the tasks when they apply.

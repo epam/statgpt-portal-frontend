@@ -1,6 +1,6 @@
 # OpenSpec Adoption Plan — `statgpt-portal-frontend`
 
-Status: temporary draft for discussion. This is not a current system specification and does not claim that the behaviors listed below have already been verified against the code.
+Status: approved working plan; OpenSpec setup and the first filter-persistence pilot are underway. This roadmap is not a current system specification and does not claim that behaviors listed for future coverage have already been verified against the code.
 
 ## Goal
 
@@ -67,9 +67,8 @@ Do not create a capability for every library by default. Start with independentl
 
 - `specs/system/filters/` is the main candidate for the first migration; use it as input, then verify against current code.
 - `specs/changes/` contains older design notes. Establish whether each idea was implemented, and how, before turning it into a current requirement.
-- `StatGPT/documentation/statgpt/tools.md` can provide domain terminology and user-visible query outcomes, but is not a UI or library API contract.
-- Documents about harmonization, dataset versions, and dataset changes may describe backend behavior or proposals. Bring only frontend-owned behavior confirmed in the implementation into frontend specs.
-- Internal StatGPT documentation is useful context, but do not copy confidential client details, queries, configuration, or secrets into this public repository.
+- Product or architecture proposals consulted during migration may describe behavior that is not implemented. Bring only behavior confirmed in this repository into main specs.
+- Do not copy confidential data, private configuration, or secrets into this public repository.
 
 ## Adoption exit criteria
 

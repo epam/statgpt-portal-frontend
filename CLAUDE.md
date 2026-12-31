@@ -67,21 +67,27 @@ Chat responses use SSE (Server-Sent Events). `ChatMessagesContext` tracks the `i
 
 ### Documentation
 
-Specs live in `specs/`:
+`openspec/specs/` is the authoritative current-behavior documentation for capabilities
+migrated to OpenSpec. `specs/system/` remains the reference for capabilities not yet
+migrated; see each subsystem index for the migration ledger. `specs/changes/` contains
+existing design notes and must not be treated as proof that a proposal was implemented.
 
-- `specs/system/` — reference documentation describing how the application works.
-  Each subfolder covers one subsystem and is kept in sync with the code.
-  - `specs/system/filters/` — full lifecycle of filters, dataset merging, SDMX
-    constraints, system-message persistence, grids, Python attachment, applied-filters
-    display, and chart attachments. See `specs/system/filters/README.md` for the index
-    and file-to-spec mapping.
+For behavior changes, use the OpenSpec change lifecycle and update the owning current spec
+in the same change. During migration, follow `.claude/rules/spec-conventions.md` to determine
+whether OpenSpec or a legacy system document owns the affected behavior; do not silently let
+both become competing sources of truth.
+Validate specs with `openspec validate --specs --strict` (or validate one capability by name).
 
-- `specs/changes/` — design specs for in-progress or planned features. Each file is
-  a time-stamped design document produced during brainstorming before implementation
-  begins.
+#### Mandatory documentation scope for every agent run
 
-When editing files covered by a system spec, update the relevant spec in the same
-change — see `.claude/rules/spec-conventions.md`.
+Before writing or updating documentation, inspect this repository's source, tests,
+configuration, and explicitly stated goals. Document only behavior implemented in this
+repository and goals assigned to it. Do not infer, cite, or describe downstream consumers,
+client deployments, other repositories, or external use cases. Describe dependencies only at
+the boundary implemented here; do not make claims about dependency internals or usage
+elsewhere. Main specs describe verified current behavior; unimplemented goals belong in a
+change proposal. If facts outside this scope are required, mark them unknown and ask for
+direction rather than assuming.
 
 ### Styling
 
